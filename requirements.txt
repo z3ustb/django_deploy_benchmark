@@ -1,0 +1,27 @@
+# Django core
+Django>=4.2,<5.0
+djangorestframework>=3.14.0
+
+# ASGI server
+daphne>=4.0.0
+uvicorn[standard]>=0.24.0
+gunicorn>=21.2.0
+
+# Database
+mysqlclient>=2.2.0
+# Alternative: PyMySQL for easier installation
+# PyMySQL>=1.1.0
+
+# Async database support
+django-mysql>=4.12.0
+
+# Performance testing
+locust>=2.20.0
+
+# Process management
+supervisor>=4.2.5
+
+# Utilities
+python-dotenv>=1.0.0
+httpx>=0.25.0
+aiohttp>=3.9.0
